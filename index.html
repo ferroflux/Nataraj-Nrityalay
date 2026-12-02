@@ -6,11 +6,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nataraj Nrityalay</title>
   <meta name="description"
-    content="Nataraj Nrityalay is a Kathak dance academy founded by Guru Reva Rakesh Medhekar, rooted in the Lucknow Gharana tradition. A sanctuary for classical dance, devotion, and the guru-shishya parampara.">
+    content="Nataraj Nrityalay is a Kathak dance academy founded by Guru Reva Rakesh Medhekar, rooted in the Lucknow Gharana tradition. A sanctuary for classical dance, devotion, and the guru shishya parampara.">
+  <meta name="theme-color" content="#4e1520">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nataraj Nrityalay">
+  <meta property="og:title" content="Nataraj Nrityalay">
+  <meta property="og:description" content="Nataraj Nrityalay is a Kathak dance academy founded by Guru Reva Rakesh Medhekar, rooted in the Lucknow Gharana tradition. A sanctuary for classical dance, devotion, and the guru shishya parampara.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Hind:wght@300;400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Hind:wght@300;400;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -29,7 +35,7 @@
       <a href="index.html" class="nav-logo">
         <span class="nav-logo-main">Nataraj Nrityalay</span>
       </a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
@@ -45,13 +51,13 @@
     <!-- Hero Section -->
     <section class="hero" id="hero">
       <div class="hero-bg-parallax" id="heroBg">
-        <img src="instructor.jpeg" alt="Guru Reva Rakesh Medhekar performing Kathak" class="hero-image" loading="eager">
+        <img src="images/nataraj-murti.jpg" alt="Nataraj, Lord Shiva as the cosmic dancer, a sacred murti at the academy" class="hero-image" loading="eager" fetchpriority="high">
         <div class="hero-vignette"></div>
       </div>
       <div class="hero-content reveal-up" id="heroContent">
         <div class="hero-text">
           <p class="hero-eyebrow">An Institution of Classical Dance</p>
-          <h1 class="hero-title">Nataraj<br>Nrityalay</h1>
+          <h1 class="hero-title">Nataraj <br>Nrityalay</h1>
           <p class="hero-subtitle">Kathak · <em>Lucknow Gharana</em></p>
           <p class="hero-quote">"Dance is not just an art form, but a spiritual journey."</p>
           <a href="about.html" class="btn-primary" id="hero-cta">Explore the Academy</a>
@@ -101,18 +107,18 @@
             <p class="body-text">Nataraj Nrityalay is a sanctuary for the classical art of Kathak, rooted in the refined
               elegance of the <em
                 title="One of the major schools of Kathak dance, known for its grace and lyrical quality">Lucknow
-                Gharana</em>. Founded by Guru Reva Rakesh Medhekar, the academy carries forward a living tradition — one
+                Gharana</em>. Founded by Guru Reva Rakesh Medhekar, the academy carries forward a living tradition, one
               in which every movement is an act of devotion and every recital a conversation with the divine.</p>
             <p class="body-text">Here, dance is not taught merely as technique. It is transmitted through the sacred
               bond of the <em
-                title="The traditional relationship between teacher and student in Indian arts">guru-shishya</em>
-              parampara — a relationship built on patience, trust, and years of shared <em
+                title="The traditional relationship between teacher and student in Indian arts">guru shishya</em>
+              parampara, a relationship built on patience, trust, and years of shared <em
                 title="The training and practice received under a guru">taalim</em>.</p>
             <a href="about.html" class="btn-secondary">Read Our Story</a>
           </div>
           <div class="about-teaser-image reveal-up delay-2">
             <div class="image-frame image-frame--offset">
-              <img src="group.jpeg" alt="Students of Nataraj Nrityalay" loading="lazy">
+              <img src="images/tabla.jpg" alt="Kathak students performing together at Nataraj Nrityalay" loading="lazy">
             </div>
           </div>
         </div>
@@ -128,6 +134,24 @@
           <p class="section-subheading">The art of Kathak rests on four foundations, each as essential as the others.
           </p>
         </div>
+        <div class="what-we-teach-media reveal-up delay-1">
+          <div class="what-we-teach-media-inner">
+            <div class="what-we-teach-video">
+              <video data-autoplay muted loop playsinline preload="none" poster="images/what-we-teach-1.jpg" aria-label="Kathak dance practice at Nataraj Nrityalay">
+                <source src="images/what-we-teach.mp4" type="video/mp4">
+                <img src="images/what-we-teach-1.jpg" alt="Kathak dance practice at Nataraj Nrityalay" loading="lazy">
+              </video>
+            </div>
+            <div class="what-we-teach-images">
+              <div class="what-we-teach-img">
+                <img src="images/what-we-teach-1.jpg" alt="Classical Kathak dance pose performed by a student of Nataraj Nrityalay" loading="lazy">
+              </div>
+              <div class="what-we-teach-img">
+                <img src="images/what-we-teach-2.jpg" alt="Saraswati Vandana, a devotional invocation performed through Kathak" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
         <div class="pillars-grid">
           <div class="pillar-card reveal-up delay-1">
             <div class="pillar-icon">
@@ -138,8 +162,8 @@
               </svg>
             </div>
             <h3 class="pillar-title">Technical Precision</h3>
-            <p class="pillar-text">Mastery of <em>tatkaar</em> (footwork), posture, and the geometric grammar of Kathak
-              — built slowly, correctly, and without compromise.</p>
+            <p class="pillar-text">Mastery of <em>tatkaar</em> (footwork), posture, and the geometric grammar of Kathak,
+              built slowly, correctly, and without compromise.</p>
           </div>
           <div class="pillar-card reveal-up delay-2">
             <div class="pillar-icon">
@@ -152,8 +176,8 @@
               </svg>
             </div>
             <h3 class="pillar-title">Graceful Movement</h3>
-            <p class="pillar-text">The distinctive quality of the Lucknow school — a softness in the spine, a
-              deliberateness in the wrist — that makes Kathak appear effortless and utterly refined.</p>
+            <p class="pillar-text">The distinctive quality of the Lucknow school, a softness in the spine and a
+              deliberateness in the wrist, makes Kathak appear effortless and utterly refined.</p>
           </div>
           <div class="pillar-card reveal-up delay-3">
             <div class="pillar-icon">
@@ -167,8 +191,8 @@
               </svg>
             </div>
             <h3 class="pillar-title">Abhinaya <span class="hindi-gloss">(Expression)</span></h3>
-            <p class="pillar-text"><em title="The art of dramatic expression in classical Indian dance">Abhinaya</em> —
-              the language of the face, the eyes, and the hands — is where dance becomes storytelling and the body
+            <p class="pillar-text"><em title="The art of dramatic expression in classical Indian dance">Abhinaya</em>,
+              the language of the face, the eyes, and the hands, is where dance becomes storytelling and the body
               becomes a vessel for emotion.</p>
           </div>
           <div class="pillar-card reveal-up delay-4">
@@ -182,7 +206,7 @@
             </div>
             <h3 class="pillar-title">Taalim <span class="hindi-gloss">(Discipline)</span></h3>
             <p class="pillar-text">The rigorous, patient practice of <em
-                title="Training and instruction received from a guru over years">taalim</em> — the daily sadhana that
+                title="Training and instruction received from a guru over years">taalim</em>, the daily sadhana that
               separates a dancer who can perform from one who truly embodies the art.</p>
           </div>
         </div>
@@ -203,7 +227,7 @@
             <h2 class="founder-name">Guru Reva<br>Rakesh Medhekar</h2>
             <p class="body-text">A disciple of the Lucknow <em>gharana</em> tradition with decades of dedicated practice
               and teaching, Guru Reva Rakesh Medhekar brings both technical authority and a deeply personal warmth to
-              her teaching. Her students do not merely learn steps — they learn to see dance as a form of prayer.</p>
+              her teaching. Her students do not merely learn steps; they learn to see dance as a form of prayer.</p>
             <p class="body-text">Under her guidance, Nataraj Nrityalay has become a home for serious students who seek
               not just performance, but transformation.</p>
             <a href="about.html#founder" class="btn-secondary">Her Story</a>
@@ -221,12 +245,18 @@
           <h2 class="cta-heading">Begin Your Journey.</h2>
           <p class="cta-sub">The path of Kathak is long, patient, and deeply rewarding. We welcome all who come with
             sincerity.</p>
-          <a href="contact.html" class="btn-primary" id="cta-inquiry">Send an Inquiry</a>
+          <a href="https://wa.me/917058088217?text=Namaste%2C%20I%20would%20like%20to%20know%20more%20about%20Kathak%20classes%20at%20Nataraj%20Nrityalay." target="_blank" rel="noopener noreferrer" class="btn-primary" id="cta-inquiry">Chat on WhatsApp</a>
         </div>
         <div class="paisley-motif paisley-motif--right" aria-hidden="true"></div>
       </div>
     </section>
   </main>
+
+  <!-- WhatsApp: opens a chat directly -->
+  <a class="wa-float" href="https://wa.me/917058088217?text=Namaste%2C%20I%20would%20like%20to%20know%20more%20about%20Kathak%20classes%20at%20Nataraj%20Nrityalay." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-float-label">Chat with us</span>
+  </a>
 
   <!-- Footer -->
   <footer class="site-footer">
@@ -247,7 +277,7 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 
 </html>
